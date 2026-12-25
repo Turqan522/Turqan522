@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://turqan-data-lab.vercel.app/"><img alt="Try live demos" src="https://img.shields.io/badge/Live_demos-0A7164?style=for-the-badge"></a>
-<a href="https://github.com/Turqan522/Turqan522/raw/refs/heads/main/Turqan_Ciraqzade_CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download_CV-16314B?style=for-the-badge"></a>
+<a href="https://github.com/Turqan522/Turqan522/raw/abcd50570ca211aa832a6d75a87e707bcf686a89/Turqan_Ciraqzade_CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/Download_CV-16314B?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/turganchiragzade"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1862A6?style=for-the-badge"></a>
 <a href="https://turqan522.github.io/turqan-portfolio-motion/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-16314B?style=for-the-badge"></a>
 </p>
