@@ -18,6 +18,11 @@ I’m interested in how models make decisions, especially when the data is incom
 
 ### Experiments and practice
 
+### My Python practice
+
+[**NumPy, pandas & Matplotlib**](https://github.com/Turqan522/Data-Science-Projects/blob/main/practice.ipynb) · Four charts and step-by-step notes in Azerbaijani  
+[**Python functions**](https://github.com/Turqan522/Data-Structures-Algorithms/blob/main/functions.py) · Eight exercises from PyCharm with ten checks
+
 [**Data science**](https://github.com/Turqan522/Data-Science-Projects)　 Baku housing · Music ranking · Azerbaijani sentiment · PDF Q&A · Transit  
 [**ML from scratch**](https://github.com/Turqan522/Machine-Learning-From-Scratch)　 Regression and clustering in NumPy  
 [**Algorithms**](https://github.com/Turqan522/Data-Structures-Algorithms)　 Arrays, stacks, search and graphs  
