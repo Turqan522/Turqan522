@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="wave"><stop stop-color="#061528"/><stop offset=".43" stop-color="#38f6d2"/><stop offset="1" stop-color="#9580ff"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#24405c"/></pattern></defs>
+<rect width="1200" height="300" rx="20" fill="#061528"/><rect width="1200" height="300" rx="20" fill="url(#dots)"/>
+<g fill="none" stroke-width="1.6"><path d="M540 290 C750 270 770 -120 930 100 S1120 290 1260 -20" stroke="url(#wave)" opacity="0.25"/>
+<path d="M540 293 C750 265 770 -108 930 104 S1120 280 1260 -16" stroke="url(#wave)" opacity="0.271"/>
+<path d="M540 296 C750 260 770 -96 930 108 S1120 270 1260 -12" stroke="url(#wave)" opacity="0.292"/>
+<path d="M540 299 C750 255 770 -84 930 112 S1120 260 1260 -8" stroke="url(#wave)" opacity="0.313"/>
+<path d="M540 302 C750 250 770 -72 930 116 S1120 250 1260 -4" stroke="url(#wave)" opacity="0.334"/>
+<path d="M540 305 C750 245 770 -60 930 120 S1120 240 1260 0" stroke="url(#wave)" opacity="0.355"/>
+<path d="M540 308 C750 240 770 -48 930 124 S1120 230 1260 4" stroke="url(#wave)" opacity="0.376"/>
+<path d="M540 311 C750 235 770 -36 930 128 S1120 220 1260 8" stroke="url(#wave)" opacity="0.397"/>
+<path d="M540 314 C750 230 770 -24 930 132 S1120 210 1260 12" stroke="url(#wave)" opacity="0.41800000000000004"/>
+<path d="M540 317 C750 225 770 -12 930 136 S1120 200 1260 16" stroke="url(#wave)" opacity="0.439"/>
+<path d="M540 320 C750 220 770 0 930 140 S1120 190 1260 20" stroke="url(#wave)" opacity="0.46"/>
+<path d="M540 323 C750 215 770 12 930 144 S1120 180 1260 24" stroke="url(#wave)" opacity="0.481"/>
+<path d="M540 326 C750 210 770 24 930 148 S1120 170 1260 28" stroke="url(#wave)" opacity="0.502"/>
+<path d="M540 329 C750 205 770 36 930 152 S1120 160 1260 32" stroke="url(#wave)" opacity="0.523"/>
+<path d="M540 332 C750 200 770 48 930 156 S1120 150 1260 36" stroke="url(#wave)" opacity="0.544"/>
+<path d="M540 335 C750 195 770 60 930 160 S1120 140 1260 40" stroke="url(#wave)" opacity="0.565"/>
+<path d="M540 338 C750 190 770 72 930 164 S1120 130 1260 44" stroke="url(#wave)" opacity="0.5860000000000001"/>
+<path d="M540 341 C750 185 770 84 930 168 S1120 120 1260 48" stroke="url(#wave)" opacity="0.607"/>
+<path d="M540 344 C750 180 770 96 930 172 S1120 110 1260 52" stroke="url(#wave)" opacity="0.628"/>
+<path d="M540 347 C750 175 770 108 930 176 S1120 100 1260 56" stroke="url(#wave)" opacity="0.649"/>
+<path d="M540 350 C750 170 770 120 930 180 S1120 90 1260 60" stroke="url(#wave)" opacity="0.67"/>
+<path d="M540 353 C750 165 770 132 930 184 S1120 80 1260 64" stroke="url(#wave)" opacity="0.6910000000000001"/>
+<path d="M540 356 C750 160 770 144 930 188 S1120 70 1260 68" stroke="url(#wave)" opacity="0.712"/>
+<path d="M540 359 C750 155 770 156 930 192 S1120 60 1260 72" stroke="url(#wave)" opacity="0.7330000000000001"/>
+<path d="M540 362 C750 150 770 168 930 196 S1120 50 1260 76" stroke="url(#wave)" opacity="0.754"/>
+<path d="M540 365 C750 145 770 180 930 200 S1120 40 1260 80" stroke="url(#wave)" opacity="0.775"/>
+<path d="M540 368 C750 140 770 192 930 204 S1120 30 1260 84" stroke="url(#wave)" opacity="0.796"/>
+<path d="M540 371 C750 135 770 204 930 208 S1120 20 1260 88" stroke="url(#wave)" opacity="0.8170000000000001"/>
+<path d="M540 374 C750 130 770 216 930 212 S1120 10 1260 92" stroke="url(#wave)" opacity="0.8380000000000001"/>
+<path d="M540 377 C750 125 770 228 930 216 S1120 0 1260 96" stroke="url(#wave)" opacity="0.859"/>
+<path d="M540 380 C750 120 770 240 930 220 S1120 -10 1260 100" stroke="url(#wave)" opacity="0.88"/>
+<path d="M540 383 C750 115 770 252 930 224 S1120 -20 1260 104" stroke="url(#wave)" opacity="0.901"/></g>
+<g font-family="DejaVu Sans, sans-serif"><text x="58" y="75" fill="#53ebcf" font-size="18" letter-spacing="4">BAKU  /  AZERBAIJAN</text>
+<text x="54" y="161" font-size="64" font-weight="bold" fill="#f5fbff">Turqan Çıraqzadə</text>
+<text x="58" y="222" font-size="26" fill="#bbd3ed">Data Science   ·   Machine Learning   ·   Generative AI</text></g></svg>
