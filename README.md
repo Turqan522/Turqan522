@@ -11,6 +11,7 @@ I’m interested in how models make decisions, especially when the data is incom
 | Project | What I’m exploring |
 | --- | --- |
 | [CVMatch AI](https://github.com/Turqan522/CVmatch-Ai) | How can applicants see where their CV matches a job description and where it needs work? |
+| [Taxi price regression](https://github.com/Turqan522/MachineLearning/blob/main/Taxi_Price_pricing.ipynb) | Comparing the normal equation with batch, stochastic and mini-batch gradient descent. |
 | [SmartFlow AI](https://github.com/Turqan522/Data-Science-Projects#smartflow) | Can yesterday’s passenger counts help predict today's rush hour? |
 | [Urban](https://github.com/Turqan522/Urban-Main) | Exploring evacuation routes and shelter capacity with interactive maps. |
 | [SpendNote](https://github.com/Turqan522/SpendNote) | Tracking small purchases and upcoming subscription payments. |
